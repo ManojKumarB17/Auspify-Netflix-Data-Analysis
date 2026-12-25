@@ -1,0 +1,33 @@
+
+NETFLIX BUSINESS INSIGHTS REPORT
+
+1. DATASET OVERVIEW
+Total Titles: 8790
+Total Columns: 10
+
+2. CONTENT TYPE ANALYSIS
+Movies: 6126
+TV Shows: 2664
+Movie Share: 69.69%
+TV Show Share: 30.31%
+
+3. GENRE ANALYSIS
+Most Common Genre: International Movies
+
+4. COUNTRY ANALYSIS
+Top Content Producing Country: United States
+
+5. RELEASE YEAR ANALYSIS
+Highest Release Year: 2018
+Number of Titles: 1146
+
+6. RATING ANALYSIS
+Most Common Rating: TV-MA
+
+7. CONCLUSION
+The analysis identifies content distribution,
+genre representation, country contribution,
+release-year patterns and rating categories.
+
+These findings can support content catalogue
+planning and further business investigation.

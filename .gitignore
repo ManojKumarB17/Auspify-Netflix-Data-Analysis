@@ -1,0 +1,11 @@
+@'
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Do not upload raw or processed datasets without permission
+Dataset/*.csv
+Output/*.csv
+'@ | Set-Content .gitignore
