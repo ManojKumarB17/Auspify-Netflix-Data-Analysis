@@ -46,7 +46,3 @@ This project analyzes Netflix movies and TV shows using Python to identify conte
    `pip install pandas numpy matplotlib seaborn plotly`
 3. Run the Python scripts in task order.
 
-## Author
-Manoj Kumar B.
-
-GitHub: https://github.com/ManojKumarB17
